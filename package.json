@@ -1,0 +1,27 @@
+{
+  "name": "cat-draw-game",
+  "version": "1.0.0",
+  "description": "Draw to Feed Cat - A heartwarming physics puzzle game",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "cap:init": "npx cap init 'Draw to Feed Cat' com.catdrawgame.app --web-dir .",
+    "cap:add:ios": "npx cap add ios",
+    "cap:sync": "npx cap sync",
+    "cap:open:ios": "npx cap open ios"
+  },
+  "keywords": [
+    "game",
+    "puzzle",
+    "cat",
+    "physics",
+    "hypercasual"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@capacitor/ios": "^8.1.0"
+  }
+}

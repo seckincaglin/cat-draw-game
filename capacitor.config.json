@@ -1,0 +1,11 @@
+{
+  "appId": "com.catdrawgame.app",
+  "appName": "Draw to Feed Cat",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
